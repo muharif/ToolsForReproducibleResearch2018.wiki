@@ -1,5 +1,8 @@
 > "A biologist prefers to share toothbrush than to share gene names" former EU Bioinformatics Head
 
+## Slide:
+https://github.com/rasmusagren/repres_slides/raw/master/data_management.pdf
+
 ## Intro
 ### Why managing research data?
     * Make life easier
